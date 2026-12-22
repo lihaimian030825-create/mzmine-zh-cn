@@ -1,0 +1,837 @@
+Mass detection	质谱寻峰
+Mass detector	寻峰算法
+Mass calibration	质量校准
+Chromatogram builder	构建色谱
+Chromatogram builder (deprecated, see Help)	色谱构建（旧版）
+Chromatogram deconvolution	色谱解卷积
+Local minimum feature resolver	局部极小值拆峰
+Local minimum resolver	局部极小值拆峰
+ADAP chromatogram builder	ADAP 色谱构建
+ADAP feature resolver	ADAP 拆峰
+ADAP3D feature detection (experimental)	ADAP3D 寻峰（实验）
+Noise amplitude feature resolver	按噪声幅度拆峰
+Savitzky golay feature resolver	SG 平滑拆峰
+Spectral deconvolution	谱图解卷积
+Targeted feature detection	靶向特征检测
+Manual feature detector	手动寻峰
+XIC Manual feature detector	手动提取离子峰
+Feature finder	特征寻峰
+Feature finder (multithreaded)	多线程寻峰
+Feature filter	特征过滤
+Feature list blank subtraction	扣除空白特征
+Feature list rows filter	特征行过滤
+Duplicate peak filter	重复峰过滤
+Feature intensity plot	特征强度图
+Intensity normalizer	强度归一化
+Isotope pattern preview	预览同位素分布
+Isotope pattern export	导出同位素分布
+Isotope peak scanner	同位素峰扫描
+Isotopic peaks finder	同位素峰检测
+13C isotope filter (formerly: isotope grouper)	碳十三同位素过滤
+Isotope grouper	同位素分组
+Ion identity networking	离子关联网络
+Ion Identity Molecular Networks	离子身份分子网络
+Ion identity network refinement	优化离子关联网络
+Correlation grouping (metaCorrelate)	相关性分组
+Compound grouping (beta)	化合物分组（测试）
+Compound row quality checks	化合物质量检查
+Annotate possible isomers	标注可能的异构体
+Refine fragmentation scans of features	优化特征碎片扫描
+Group MS2 scans with features	关联二级扫描与特征
+MS/MS scan pairing	二级谱配对
+MS/MS Spectra Merge	合并二级谱
+Spectra merging (advanced presets)	合并谱图（高级预设）
+Spectra merging (advanced)	合并谱图（高级）
+Spectra merging (simple)	合并谱图（简易）
+Merge files	合并文件
+Merge lists	合并列表
+Precursor purity checker (purity)	检查前体纯度
+Score intra-row purity by MS2 similarity	按二级谱相似性评估行内纯度
+Quality parameters	质量参数
+Neutral loss filter	中性丢失过滤
+Crop filter	截取范围
+Scan by scan filtering	逐张谱过滤
+Scan smoothing (LC/MS or MS level 1)	扫描平滑（一级谱）
+Scan histograms	扫描直方图
+Scan signal removal	去除扫描信号
+Join aligner	联合对齐
+RANSAC aligner	RANSAC 对齐
+Path aligner	路径对齐
+Same RT and m/z range gap filler	按保留时间和质荷比补峰
+Peak finder	寻峰
+Retention time correction on scans	校正扫描保留时间
+Retention time correction on feature lists	校正特征表保留时间
+Multi linear RT calibration	多段线性保留时间校准
+Spectral library search	谱库检索
+Spectral library search (legacy)	谱库检索（旧版）
+Single spectra spectral library search	单张谱检索
+Spectral library to feature list	谱库转特征表
+Local spectral libraries search results	本地谱库检索结果
+Analog spectral library search	谱库类似物检索
+Local compound database search	本地化合物库检索
+Custom database search	自定义数据库检索
+NIST MS search	NIST 质谱检索
+MS2 similarity search	二级谱相似性检索
+Formula prediction	分子式预测
+Sum formula prediction	分子式预测
+Formula prediction for ion identities	按离子类型预测分子式
+Sort formulas	分子式排序
+Structure similarity (Tanimoto)	结构相似性（谷本系数）
+Structure rendering	结构绘制
+Modified cosine	修正余弦
+Cosine similarity	余弦相似性
+Raw data overview	原始数据概览
+Raw data summary	原始数据摘要
+Data file statistics	数据文件统计
+Compound dashboard	化合物面板
+Lipid annotation summary	脂质注释摘要
+Lipid Annotation	脂质注释
+Integration dashboard - Manual integration	手动积分面板
+TIC/XIC visualizer	总离子流与提取离子流
+Spectra visualizer	质谱图
+Spectra stack visualizer	谱图堆叠显示
+Spectral mirror (USI enabled)	镜像谱图（支持 USI）
+2D visualizer	二维可视化
+3D visualizer	三维可视化
+MS/MS scatter plot	二级谱散点图
+Scatter plot	散点图
+CV plot	变异系数图
+One-way ANOVA Test	单因素方差分析
+Hierarchical Clustering	层次聚类
+Optimizer	参数优化
+Optimizer (simple)	简易参数优化
+Feature list info window	特征表信息
+Ion mobility raw data overview	离子淌度数据概览
+Ion mobility trace builder	构建淌度曲线
+IMS visualizer	离子淌度可视化
+Import MS data	导入质谱数据
+Import data	导入数据
+Import spectral library	导入谱库
+Import GNPS results	导入 GNPS 结果
+Import mzTab-m file	导入 mzTab-m
+Import from csv file.	从 CSV 导入
+Project metadata import	导入项目元数据
+Project metadata export	导出项目元数据
+SCIEX wiff/wiff2 import	导入 SCIEX WIFF
+Bruker TDF file import	导入布鲁克 TDF
+Thermo RAW file import	导入赛默飞 RAW
+ZIP/gZIP file import	导入压缩文件
+mzML file import via MSDK	通过 MSDK 导入 mzML
+Advanced import	高级导入
+Export to CSV file (modular)	导出 CSV（模块化）
+Export CSV (legacy MZmine 2)	导出 CSV（兼容旧版）
+Export all annotations to CSV file	导出全部注释到 CSV
+Export to SQL database	导出至 SQL 数据库
+Export to featureML file	导出 featureML
+Export scans (feature list)	导出扫描谱（特征表）
+Export scans (raw data)	导出扫描谱（原始数据）
+Export for SIRIUS	导出至 SIRIUS
+Export for statistics (MetaboAnalyst)	导出至 MetaboAnalyst
+Export molecular networking files (e.g., GNPS, FBMN, IIMN, MetGem)	导出分子网络文件（GNPS 等）
+Merge & export spectral libraries	合并并导出谱库
+MS2 quality export	导出二级谱质量
+Spectra	谱图
+Spectrum	质谱图
+Chromatogram	色谱图
+Chromatograms	色谱图
+Base peak	基峰
+Base peak intensity	基峰强度
+Total ion current	总离子流
+Retention time	保留时间
+Retention time range	保留时间范围
+Retention time filter	保留时间筛选
+Retention time tolerance	保留时间容差
+RT tolerance	保留时间容差
+m/z tolerance	质荷比容差
+m/z range	质荷比范围
+m/z tolerance (scan-to-scan)	相邻扫描的质荷比容差
+MS1 to MS2 precursor tolerance (m/z)	一二级前体质荷比容差
+Minimum relative feature height	最低相对峰高
+Minimum required signals	最少信号数
+Noise level	噪声阈值
+Noise factor	噪声倍数
+Minimum consecutive scans	最少连续扫描数
+Minimum intensity for consecutive scans	连续扫描最低强度
+Minimum absolute height	最低绝对峰高
+Minimum relative height	最低相对峰高
+Minimum intensity	最低强度
+Minimum height	最低峰高
+Maximum height	最高峰高
+Chromatographic threshold	色谱阈值
+Minimum search range RT/Mobility (absolute)	最小搜索范围（保留时间或淌度）
+Min ratio of peak top/edge	峰顶与边缘最小比值
+Peak duration range (min/mobility)	峰宽范围（分钟或淌度）
+Minimum scans (data points)	最少扫描数（数据点）
+Dimension	维度
+Scan number	扫描编号
+Scan filters	扫描筛选
+Scan definition	扫描说明
+Spectrum type	谱图类型
+MS level filter	质谱级别筛选
+MS level	质谱级别
+Polarity	极性
+Mobility	淌度
+Ion mobility	离子淌度
+Collision energy	碰撞能量
+Collision cross section	碰撞截面
+Charge	电荷
+Charge state	电荷态
+Precursor	前体
+Precursor m/z	前体质荷比
+Precursor charge	前体电荷
+Intensity	强度
+Relative intensity	相对强度
+Peak area	峰面积
+Peak height	峰高
+Area	面积
+Height	高度
+Quantification	定量
+Quantitation	定量
+Calibration	校准
+Calibration curve	校准曲线
+Concentration	浓度
+Internal standard	内标
+External standard	外标
+Quality control	质量控制
+Blank	空白
+Blank subtraction	空白扣除
+Sample	样品
+Samples	样品
+Sample type	样品类型
+Molecular formula	分子式
+Formula	分子式
+Compound	化合物
+Compound name	化合物名称
+Adduct	加合离子
+Adducts	加合离子
+Isotope pattern	同位素分布
+Score	评分
+Similarity	相似度
+Minimum score	最低评分
+Minimum matched signals	最少匹配信号数
+File names	文件名
+Filename	文件名
+File name	文件名
+Suffix	后缀
+Output file	输出文件
+Input files	输入文件
+Output directory	输出目录
+Output format	输出格式
+Output files	输出文件
+Original feature list	原始特征表
+Feature intensity	特征强度
+Filter rows	筛选行
+Spectral library files	谱库文件
+MS data	质谱数据
+Sample introduction	进样方式
+Workflow	处理流程
+Data import	数据导入
+Data-dependent acquisition	数据依赖采集
+Data-independent acquisition	数据非依赖采集
+Data-dependent acquisition with UV (DDA-UV)	数据依赖采集与紫外联用
+Data-independent acquisition with UV (DIA-UV)	数据非依赖采集与紫外联用
+Other detector to MS delay (min) (auto/manual)	检测器与质谱时间差（分钟）
+Optional wavelengths	可选波长
+Select trace type	选择信号类型
+Wavelengths	波长
+Wavelength	波长
+Baseline correction	基线校正
+Apply spectral networking (FBMN/IIMN)	启用分子网络（FBMN/IIMN）
+Apply analog search	启用类似物检索
+Export path	导出路径
+Export annotation graphics	导出注释图
+Export for molecular networking (e.g., GNPS, FBMN, IIMN, MetGem)	导出分子网络数据
+Save wizard preset	保存向导预设
+Other detectors	其他检测器
+mzwizard	流程向导
+Group by	分组
+Change	更改
+Hide ∞	不再显示
+How to cite	引用方式
+Easy workflow setup	快速设置处理流程
+Drag & drop MS data files, mzmine projects, and/or spectral libraries here	将质谱文件、项目或谱库拖到这里
+Set temp folder to a fast local drive (prefer a public folder over a user folder).	临时文件夹请放在高速本地磁盘上，建议使用公共文件夹。
+mzmine stores data on disk. Ensure enough free space. Otherwise change the memory options.	数据会写入磁盘。请留足空间，或调整内存选项。
+Set temp folder to a fast local drive (prefer a public folder over a user folder). mzmine stores data on disk. Ensure enough free space. Otherwise change the memory options.	临时目录宜设在本地高速盘的公共目录，磁盘空间不足时请调整内存选项。
+No content in table	表格暂无内容
+0 tasks	无任务
+1 task	1 个任务
+4D feature plot (Kendrick)	四维特征图（Kendrick）
+Acquisition metadata	采集信息
+Add ion identities to networks	向网络添加离子类型
+Align scans (LC/MS or MS level 1)	对齐扫描（液质或一级谱）
+Annotations graphics export (pdf, png)	导出注释图（PDF、PNG）
+Average formulas for ion identities	计算平均分子式
+Batch spectral library generation	批量构建谱库
+CCS calculation module	计算碰撞截面
+CCSBase export	导出至 CCSBase
+Calculate EC-MS potentials	计算电化学质谱电位
+Check ion identities by MS/MS	通过二级谱核查离子类型
+Chromatogram blank subtraction	扣除空白色谱
+Clear Retention time correction on scans	清除扫描保留时间校正
+Clear feature list annotations	清除特征表注释
+Clear ion identities	清除离子类型
+Close all windows	关闭全部窗口
+Configure compound representations	配置化合物表示方式
+Correlated features Δ m/z histogram	相关特征质荷比差值分布
+Correlation coefficient histogram (grouped feature shapes)	分组峰形相关系数直方图
+DIA pseudo MS2 builder (experimental)	构建 DIA 伪二级谱（实验）
+Define global ions	设置全局离子
+Denormalize scans (multiply by injection time)	取消扫描归一化（乘以注入时间）
+Export MSn trees	导出多级谱树
+Export feature data	导出特征数据
+Export feature networks to csv	导出特征网络为 CSV
+Export spectral networks to graphml (FBMN/IIMN)	导出谱图网络为 GraphML
+Export to GNPS library batch submission	导出 GNPS 谱库批量提交文件
+Export to GNPS-GC-MS (with ADAP)	导出至 GNPS 气质平台（ADAP）
+Export to MGF file (ADAP)	导出 MGF（ADAP）
+Export to MSP file (ADAP)	导出 MSP（ADAP）
+External CCS calibration	外标碰撞截面校准
+Extract project sample metadata	提取项目样品信息
+FTMS shoulder peaks filter	傅里叶变换质谱肩峰过滤
+Feature histograms	特征直方图
+Feature overview / Interactive Ion Identity Molecular Networks	特征概览与交互式离子身份分子网络
+Frame visualizer	帧可视化
+GC aligner	气相色谱对齐
+GC-EI spectral deconvolution	气相电子电离谱解卷积
+Group MALDI MS2 scans with features	关联 MALDI 二级谱与特征
+Image builder	构建图像
+Image co-localization	图像共定位
+Import molecular networks/feature networks (csv/tsv)	导入分子或特征网络（CSV、TSV）
+Ims expander	离子淌度展开
+Injection time analysis	注入时间分析
+Integration dashboard	积分面板
+Internal standard CCS calibration	内标碰撞截面校准
+LC-Image Aligner	液相与成像对齐
+Library analysis csv export	谱库分析导出为 CSV
+Lipid ECN (Equivalent Carbon Number) plot	脂质等效碳数图
+Lipid annotation multi-row cleanup	多行脂质注释清理
+Lipid dashboard	脂质面板
+MALDI spot feature detection	MALDI 点样特征检测
+MALDI-timsTOF-MS2 dried-droplet acquisition	MALDI 干滴法二级谱采集
+MSn spectral trees	多级质谱树
+MSn tree feature list builder	构建多级谱树特征表
+Maldi pseudo file generator	生成 MALDI 模拟文件
+Massvoltammogram (feature list)	质谱伏安图（特征表）
+Massvoltammogram (raw data)	质谱伏安图（原始数据）
+Mobility scan merging module	合并淌度扫描
+Multi detector visualizer	多检测器可视化
+Online reactivity	在线反应性
+Preferred annotation ranking	注释优先级
+Principal component analysis (PCA)	主成分分析（PCA）
+Redefine feature list preferences	重新设置特征表偏好
+Refine IMS-MS2 spectra	优化淌度二级谱
+Retention index calculation	保留指数计算
+Set preferred lipid annotation level	设置首选脂质注释层级
+Smoothing	平滑
+Spectral / Molecular Networking	谱图网络与分子网络
+Split aligned feature list	拆分已对齐的特征表
+Statistics dashboard	统计面板
+Subset spectral library matches	筛选谱库匹配结果
+Van Krevelen Diagram	范克雷维伦图
+Venn export module	导出韦恩图
+Volcano plot	火山图
+Wavelet feature resolver (experimental)	小波拆峰（实验）
+m/z mobility region extraction	提取质荷比与淌度区域
+mzatlas databases	mzatlas 数据库
+timsTOF SIMSEF imaging scheduler	timsTOF SIMSEF 成像调度
+API key	接口密钥
+Account	账号
+Account settings	账号设置
+Sign in or sign up	登录或注册
+Forgot password?	忘记密码？
+Use offline license	使用离线许可
+Offline license	离线许可
+License	许可
+License management	许可管理
+Email	邮箱
+E-mail	邮箱
+Password	密码
+User name	用户名
+Username	用户名
+Choose user	选择用户
+Select user	选择用户
+Current user	当前用户
+Logged in	已登录
+Not logged in	未登录
+Switch user	切换用户
+Delete user	删除用户
+Open account console	打开账号控制台
+Create account	创建账号
+Temporary file directory	临时文件目录
+Temporary directory	临时目录
+Keep in memory	驻留内存
+Memory management	内存管理
+Maximum memory	最大内存
+Number of threads	线程数
+Threads	线程
+Theme	主题
+Dark mode	深色模式
+Light mode	浅色模式
+Color palette	调色板
+Chart theme	图表主题
+Number formats	数值格式
+Show tooltips	显示提示
+Proxy	代理
+Connection settings	连接设置
+Use proxy	使用代理
+Batch file	批处理文件
+Save batch file	保存批处理文件
+Load batch file	加载批处理文件
+Add to batch	加入批处理
+Remove step	移除步骤
+Move up	上移
+Move down	下移
+Duplicate	复制
+Clear queue	清空队列
+Start processing	开始处理
+Cancel all	全部取消
+Show details	显示详情
+No data	暂无数据
+No data available	暂无数据
+No files selected	未选文件
+Show all	显示全部
+Reset zoom	重置缩放
+Zoom in	放大
+Zoom out	缩小
+Plot	绘图
+Chart	图表
+Legend	图例
+Color	颜色
+Background	背景
+Columns	列
+Rows	行
+Metadata	元数据
+Chromatography	色谱
+Mass spectrometry	质谱
+Mass spectrometer	质谱仪
+Instrument	仪器
+Instrument type	仪器类型
+Select data files	选择数据文件
+Select raw data files	选择原始数据
+Selected files	已选文件
+All files	全部文件
+All data files	全部数据文件
+Extracted ion chromatogram	提取离子流图
+Total ion chromatogram	总离子流图
+Base peak chromatogram	基峰色谱图
+Fragmentation	碎裂
+Fragment ions	碎片离子
+Isolation window	隔离窗口
+Isolation purity	隔离纯度
+Positive	正离子
+Negative	负离子
+MS/MS spectra	二级质谱图
+MS/MS spectrum	二级质谱图
+Mass tolerance	质量容差
+Minimum peak height	最低峰高
+Minimum peak width	最小峰宽
+Maximum peak width	最大峰宽
+Peak width	峰宽
+Peak duration	峰持续时间
+Signal to noise ratio	信噪比
+Signal-to-noise ratio	信噪比
+Minimum absolute intensity	最低绝对强度
+Minimum relative intensity	最低相对强度
+Spectral similarity	谱图相似性
+Database	数据库
+Database file	数据库文件
+Library	谱库
+Library search	谱库检索
+Search results	检索结果
+Identifications	鉴定结果
+Integration	积分
+Manual integration	手动积分
+Calibration method	校准方法
+Regression	回归
+Weighting	权重
+Intercept	截距
+Slope	斜率
+Dilution factor	稀释倍数
+Units	单位
+Unit	单位
+Accuracy	准确度
+Precision	精密度
+Recovery	回收率
+Batch diagnostics	批次诊断
+Study comparison	组间比较
+Exposure calculation	暴露量计算
+External calibration	外标校准
+Surrogate-reference-equivalent	替代参照物等效定量
+Relative response factor	相对响应因子
+Quantifier	定量离子
+Qualifier	定性离子
+Peak picking	寻峰
+Baseline	基线
+Report	报告
+Export results	导出结果
+Export report	导出报告
+Create report	生成报告
+Data sharing and agent controls	数据共享与助手控制
+Prepare mzassist plugin for ChatGPT / Codex	准备 ChatGPT 或 Codex 插件
+Open folder	打开文件夹
+Send	发送
+Save changes	保存更改
+Discard	放弃
+Cancel task	取消任务
+Continue	继续
+Confirm	确认
+m/z value format	质荷比显示格式
+Retention time value format	保留时间格式
+Mobility value format	淌度格式
+CCS value format	碰撞截面格式
+Intensity format	强度格式
+PPM format	百万分比格式
+Score format	评分格式
+Percent format	百分比格式
+Unit format	单位格式
+Free memory in batch (experimental)	批处理时释放内存（实验）
+Fast temp files cleanup	快速清理临时文件
+User login in	用户登录
+Show tab sub titles	显示标签副标题
+Default color palette	默认调色板
+Default paint scale	默认色标
+Chart parameters	图表参数
+Theme style	主题样式
+Theme colors	主题颜色
+Presentation mode	演示模式
+Optimize IMS processing	优化离子淌度处理
+Show precursor windows	显示前体窗口
+Image paint scale transformation	图像色标变换
+MSConvert path	MSConvert 路径
+Keep files converted by MSConvert	保留转换后的文件
+Thermo raw file parser location	赛默飞原始文件解析器位置
+Apply vendor centroiding (recommended)	使用厂商质心算法（推荐）
+Show temp alert	提示临时目录设置
+Show quick start video	显示快速入门视频
+Ion mobility compatibility warnings	离子淌度兼容提示
+Sirius feature count warning	SIRIUS 特征数量提示
+Message opt out	不再提示的消息
+13C deisotoping	去除碳十三同位素峰
+Allow single scan chromatograms	允许单次扫描色谱
+Base Filtering Integer	扫描筛选基数
+CCS tolerance [%]	碰撞截面容差 [%]
+CSV export	导出 CSV
+Check MS2 neutral loss similarity	检查二级谱中性丢失相似性
+Chemical elements	化学元素
+Compare isotope pattern	比较同位素分布
+Compare spectra similarity	比较谱图相似性
+Cosine threshold (%)	余弦阈值 (%)
+Crop spectra to m/z overlap	保留质荷比重叠区
+Crop to top N signals	仅保留最强的 N 个信号
+Denormalize fragment scans (traps)	反归一化碎片谱（离子阱）
+Detect isotope signals below noise level	检测低于噪声的同位素信号
+Exclude gap-filled features	排除补峰特征
+Exclude multimers	排除多聚体
+Exclude multiple charge	排除多电荷
+Expected mass deviation	预期质量偏差
+Export ion identity networks	导出离子关联网络
+Feature height correlation	峰高相关性
+Feature list name	特征表名称
+Feature shape correlation	峰形相关性
+Handle unmatched signals	处理未匹配信号
+Intensity filter at >N signals	信号超过 N 个时按强度过滤
+Intensity threshold for correlation	相关分析强度阈值
+Isolation window offset (m/z)	隔离窗偏移 (m/z)
+Isolation window width (m/z)	隔离窗宽度 (m/z)
+Isotope m/z tolerance	同位素质荷比容差
+Job title	任务名称
+Limit by ion mobility edges	按淌度边界限制
+MS1 detector (Advanced)	一级寻峰（高级）
+MS2 detector (Advanced)	二级寻峰（高级）
+Max m/z peak width	最大质谱峰宽
+Max precursor m/z delta	最大前体质荷比差
+Maximum DP for differences matching	差值匹配最大点积
+Maximum charge	最大电荷
+Maximum charge of isotope m/z	同位素最大电荷
+Measure	度量
+Merge MS/MS	合并二级谱
+Merge MS/MS (experimental)	合并二级谱（实验）
+Merge MS/MS spectra (TIMS)	合并二级谱（TIMS）
+Meta data file	元数据文件
+Min %-intensity overlap	最小强度重叠比例
+Min correlation	最低相关性
+Min cosine similarity	最低余弦相似度
+Min data points	最少数据点数
+Min data points on edge	边缘最少数据点数
+Min feature shape correlation	最低峰形相关性
+Min m/z peak width	最小质谱峰宽
+Min matched isotope signals	最少匹配同位素信号
+Min samples filter	最少样品数筛选
+Min samples in all	全部样品中最少检出数
+Min samples in group	组内最少检出数
+Min total correlation	最低总相关性
+Minimum cos similarity	最低余弦相似度
+Minimum feature height	最低特征峰高
+Minimum samples	最少样品数
+Minimum signal intensity (absolute, TIMS)	最低信号绝对强度（TIMS）
+Minimum signal intensity (relative, TIMS)	最低信号相对强度（TIMS）
+Mobility tolerance	淌度容差
+Mobility weight	淌度权重
+Monotonic shape	单调峰形
+Only best MS2 scan	仅最佳二级扫描
+Only rows with annotation	仅有注释的行
+Open website	打开网站
+Output netCDF filename (optional)	输出 netCDF 文件名（可选）
+Precursor m/z tolerance	前体质荷比容差
+Presets	预设
+Remove precursor	去除前体
+Remove residual precursor m/z	去除残留前体信号
+Require same ID	要求鉴定一致
+Require same charge state	要求电荷态相同
+Scale level	尺度级别
+Scan types (IMS)	扫描类型（淌度）
+Scans for matching	用于匹配的扫描
+Select spectra to merge	选择待合并的谱图
+Signal count threshold (%)	信号数阈值 (%)
+Signal filters	信号筛选
+Signal threshold (intensity filter)	信号阈值（强度过滤）
+Spectral m/z tolerance	谱图质荷比容差
+Submit to GNPS	提交到 GNPS
+Suffix (or auto)	后缀（可自动）
+Wavelet window size (%)	小波窗口大小 (%)
+Weight for RT	保留时间权重
+Weight for m/z	质荷比权重
+Weights	权重
+intensity merge mode	强度合并方式
+m/z merge mode	质荷比合并方式
+m/z tolerance (MS2)	二级谱质荷比容差
+m/z tolerance (sample-to-sample)	样品间质荷比容差
+Project	项目
+Project management	项目管理
+New project	新建项目
+Recent projects	最近项目
+Open project	打开项目
+Save project	保存项目
+Save project as	项目另存为
+Close project	关闭项目
+Clear project	清空项目
+Sample metadata	样品信息
+Set preferences	首选项
+Preferences	首选项
+Configuration	配置
+Save configuration	保存配置
+Load configuration	加载配置
+Exit	退出
+Quit	退出
+Users	用户
+User	用户
+User management	用户管理
+Manage users	管理用户
+Users management	用户管理
+Sign in / Sign up	登录或注册
+Log in / Sign up	登录或注册
+Log in	登录
+Login	登录
+Log out	退出登录
+Logout	退出登录
+Sign in	登录
+Sign out	退出登录
+Sign up	注册
+Log in via browser	用浏览器登录
+Register	注册
+Remove user	移除用户
+Open users directory	打开用户目录
+Manage user online	在线管理用户
+Workspaces	工作区
+Available workspaces	可用工作区
+Academic	学术版
+Help	帮助
+Open documentation	打开说明文档
+Documentation	操作文档
+Open quick start video	快速入门视频
+Open landing page	访问主页
+Support	技术支持
+Report an issue	反馈问题
+Show log file	查看日志
+Check for updates	检查更新
+About mzmine	关于 mzmine
+About	关于
+Dependencies	依赖组件
+Tools	工具
+Quick search	快速搜索
+Search	搜索
+Search modules	搜索模块
+View	视图
+Windows	窗口
+Window	窗口
+Task manager	任务管理
+Tasks	任务
+Task	任务
+Progress	进度
+Status	状态
+Description	说明
+Priority	优先级
+Main window	主窗口
+External window	独立窗口
+Tab	标签
+Show	显示
+Hide	隐藏
+File	文件
+Edit	编辑
+Home	首页
+Introduction	入门
+Getting started	快速入门
+Welcome	欢迎
+Welcome to mzmine	欢迎使用 mzmine
+What's new	版本更新
+News	动态
+Version	版本
+Processing wizard	处理向导
+Wizard	向导
+Batch mode	批处理
+Batch processing	批量处理
+Batch queue	批处理队列
+Save batch	保存批处理
+Load batch	载入批处理
+Run batch	运行批处理
+Start batch	开始批处理
+Create batch	创建批处理
+Set up mzassist	设置 mzassist
+Agent activity	助手活动
+Data sharing	数据共享
+Connect	连接
+Disconnect	断开连接
+Connection	连接
+Connected	已连接
+Not connected	未连接
+Approve	批准
+Reject	拒绝
+Allow	允许
+Deny	拒绝
+Review	复核
+Raw data methods	原始数据处理
+Feature list methods	特征表处理
+MS data files	质谱数据文件
+Raw data files	原始数据文件
+Raw data	原始数据
+Data files	数据文件
+Feature lists	特征表
+Feature list	特征表
+Feature table	特征表格
+Features	特征
+Feature	特征
+Libraries	谱库
+Spectral libraries	质谱库
+Spectral library	质谱库
+Visualization	可视化
+Annotation	注释
+Annotations	注释
+Processing	处理
+Statistics	统计
+Graphics	图形
+Dashboards	仪表板
+Lipids	脂质
+Feature grouping	特征分组
+Feature detection	特征检测
+Spectra processing	谱图处理
+Raw data filtering	原始数据过滤
+Raw data export	原始数据导出
+Feature list filtering	特征表过滤
+Isotopes	同位素
+Alignment	对齐
+Gap filling/Recursive feature finding	补峰与递归寻峰
+Gap filling	补峰
+Normalization	归一化
+Resolving	拆峰
+Spectral deconvolution (GC)	气相质谱解卷积
+Export feature list	导出特征表
+Search precursor mass	按前体质量检索
+Search spectra	检索谱图
+MS imaging/Spots	质谱成像与点样
+EC-MS workflow	电化学质谱流程
+Show raw data overview	原始数据概览
+Show raw data summary (statistics)	原始数据统计摘要
+Show ion mobility raw data overview	离子淌度数据概览
+Show chromatogram	显示色谱图
+Show mass spectrum	显示质谱图
+Show 2D visualizer	二维可视化
+Show 3D visualizer	三维可视化
+Show MS/MS scatter plot	显示二级谱散点图
+Show file summary (Applied methods)	文件摘要与已用方法
+Export raw data file to mzML	原始数据导出为 mzML
+Export scans mgf, txt, msp and mzML	导出扫描谱（mgf、txt、msp、mzML）
+Set color	设置颜色
+Color by metadata	按样品信息着色
+Sort alphabetically	按字母排序
+Remove file	移除文件
+Rename group	重命名分组
+Group files	文件分组
+Ungroup files	取消文件分组
+Open feature list	打开特征表
+Show feature list summary	查看特征表摘要
+Set feature list preferences	设置特征表偏好
+Show compound dashboard	化合物概览
+Show statistics dashboard	统计概览
+Show integration dashboard	积分概览
+Show lipid dashboard	脂质概览
+Remove feature list	移除特征表
+Rename feature list	重命名特征表
+Group feature lists	特征表分组
+Ungroup feature lists	取消特征表分组
+Libraries to feature lists	谱库转特征表
+OK	确定
+Cancel	取消
+Apply	应用
+Reset	重置
+Yes	是
+No	否
+Next	下步
+Previous	上步
+Back	返回
+Finish	完成
+Close	关闭
+Open	打开
+Remove	移除
+Add	添加
+Delete	删除
+Clear	清空
+Clear all	清空全部
+Copy	复制
+Paste	粘贴
+Copy to clipboard	复制到剪贴板
+Save	保存
+Save as	另存为
+Load	载入
+Refresh	刷新
+Retry	重试
+Update	更新
+Download	下载
+Select	选择
+Select all	全选
+Select files	选择文件
+Select folder	选择文件夹
+Browse	浏览
+Import	导入
+Export	导出
+Run	运行
+Start	开始
+Stop	停止
+Execute	执行
+Preview	预览
+Show preview	显示预览
+Settings	设置
+Advanced	高级
+Advanced settings	高级设置
+Advanced parameters	高级参数
+Parameters	参数
+Default	默认
+Defaults	默认值
+Reset to defaults	恢复默认
+General	常规
+Options	选项
+Name	名称
+Value	数值
+Type	类型
+Filter	过滤
+Filters	过滤器
+Files	文件
+Input	输入
+Output	输出
+Error	错误
+Warning	警告
+Information	信息
+Details	详情
+Results	结果
+Tools and resources	工具与资源
+Free/total Java heap size	可用与总堆内存
